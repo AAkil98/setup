@@ -10,6 +10,8 @@ project-specific detail and overrides this file on any conflict.
   changes system state: show the plan, wait for approval.
 - Keep replies **concise — no trailing summaries** of what you just did.
 - **Honest over optimistic.** Don't oversell; flag the hard read.
+- **Architecting:** every project follows the charter in the `architecting`
+  skill (heuristics, gates, artifacts).
 
 ## Code & commits
 - Finish each unit with a clean tree: implemented, tests green, lint-clean on the
